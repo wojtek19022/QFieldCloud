@@ -21,7 +21,7 @@ from qfieldcloud.core.serializers import (
     ProjectSerializer,
     ProjectThumbnailSerializer,
 )
-from qfieldcloud.core.utils2 import project_seed
+from qfieldcloud.project import project_seed
 from qfieldcloud.project.enums import ProjectRoleOrigins
 from qfieldcloud.project.models import Project, ProjectSeed
 from qfieldcloud.subscription.exceptions import QuotaError

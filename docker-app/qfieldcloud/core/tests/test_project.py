@@ -22,7 +22,7 @@ from qfieldcloud.core.models import (
     TeamMember,
 )
 from qfieldcloud.core.tests.utils import wait_for_project_ok_status
-from qfieldcloud.core.utils2 import project_seed
+from qfieldcloud.project import project_seed
 from qfieldcloud.project.models import (
     SHARED_DATASETS_PROJECT_NAME,
     Project,

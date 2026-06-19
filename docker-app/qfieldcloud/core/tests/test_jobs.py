@@ -22,8 +22,8 @@ from qfieldcloud.core.tests.utils import (
     testdata_path,
     wait_for_project_ok_status,
 )
-from qfieldcloud.core.utils2 import project_seed
 from qfieldcloud.core.utils2.jobs import queue_job
+from qfieldcloud.project import project_seed
 from qfieldcloud.project.models import Project, ProjectSeed
 
 logging.disable(logging.CRITICAL)
