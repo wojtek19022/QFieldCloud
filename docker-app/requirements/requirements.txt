@@ -19,7 +19,7 @@ beautifulsoup4==4.13.5
     # via django-bootstrap4
 boto3==1.43.38
     # via -r /requirements/requirements.in
-boto3-stubs==1.35.90
+boto3-stubs==1.43.38
     # via -r /requirements/requirements.in
 botocore==1.43.38
     # via
