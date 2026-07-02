@@ -109,10 +109,10 @@ class DeleteObsoleteProjectPackagesJob(CronJobBase):
         packages.delete_obsolete_packages(projects)
 
 
-class SetNullJobsOutputsAfterRetentionPeriodJob(CronJobBase):
+class ClearJobOutputsAfterRetentionPeriodJob(CronJobBase):
     # runs every night at 02:00
     schedule = Schedule(run_every_mins=1440, run_at_times=["02:00"])
-    code = "qfieldcloud.set_null_jobs_outputs_after_retention_period"
+    code = "qfieldcloud.clear_jobs_outputs_after_retention_period"
 
     def do(self):
         jobs = Job.objects.filter(
